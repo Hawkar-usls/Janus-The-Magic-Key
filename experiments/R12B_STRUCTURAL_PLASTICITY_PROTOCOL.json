@@ -1,0 +1,137 @@
+{
+  "schema": "JANUS/MAGIC_KEY/R1_2B_STRUCTURAL_PLASTICITY/v1",
+  "date": "2026-12-13",
+  "status": "PREREGISTERED_RESEARCH_ONLY",
+  "parent": {
+    "repository": "Hawkar-usls/Janus-Demiurge",
+    "commit": "5e2b9491bf0da5839ac06da204df8ebf66d98dd1",
+    "path": "janus_model/checkpoints/promoted.pt",
+    "blob": "77eb490587b1f43522ea3c611ac319bfb6395a45",
+    "bytes": 1798547
+  },
+  "original": {
+    "candidate": "tools/json_structural_intelligence_r12.py",
+    "adapter": "janus_model/extensions/json_causal_convolution.py",
+    "adapter_blob": "5fe67bd0fe7ef44a32521eb7f8b4754e1ba214ee",
+    "model_blob": "11e359e89d3946895b2e0d6817c54253f09dfed1",
+    "train_registry_blob": "a74185391e508c88d7212c69721a52134cc8c388"
+  },
+  "registry": {
+    "repository": "Hawkar-usls/janus-meta-registry",
+    "commit": "82d6f2a2e72e53c7789bb27fe856f52e252918dd",
+    "sources": [
+      {
+        "split": "train",
+        "path": "data/JANUS-AGAPE-FIRST-VALID-SEEDER-R1-DEPLOYMENT-2026-12-13.json",
+        "blob": "ab9e050ab7f239adc791fe7cc07a9ea8ab239b93",
+        "size": 3342
+      },
+      {
+        "split": "train",
+        "path": "data/JANUS-ARCUS-INTERIOR-SELECTIVUS-R1-INDEPENDENT-REPLAY-2026-12-13.json",
+        "blob": "6e9f092577593f04c4576430554526b0328fde90",
+        "size": 10007
+      },
+      {
+        "split": "train",
+        "path": "data/JANUS-NIMB-SWARM-R2A-VERIFIED-REINCARNATION-2026-12-13.json",
+        "blob": "487aaf8df6c5a81e63f7a4e739944abce00c03eb",
+        "size": 2805
+      },
+      {
+        "split": "train",
+        "path": "data/JANUS-PARADOX-HEREDITARY-RECOVERY-R4-2026-12-13.json",
+        "blob": "19d3d4a66dc9d3908b3f77b509a74e43cc09be6e",
+        "size": 2799
+      },
+      {
+        "split": "train",
+        "path": "data/JANUS-HERO-R2-EXHAUSTIVE-ADAPTIVE-LEARNING-2026-12-13.json",
+        "blob": "28709cd9306ad752a06e0ecbf784d04e3f0c8a9a",
+        "size": 7046
+      },
+      {
+        "split": "train",
+        "path": "data/JANUS-ROADMAP-S01-HEREDITARY-INVENTORY-2026-12-13-R2.json",
+        "blob": "1a38f126c996e002a12ad9ffffb45b2cd645b24f",
+        "size": 7703
+      },
+      {
+        "split": "train",
+        "path": "data/JANUS-ANTI-DOMINANCE-NATIVE-LEARNING-HOMEOSTASIS-R65D-2026-12-13.json",
+        "blob": "b1ae69690239c7a145171fc6245d981c60213e74",
+        "size": 2135
+      },
+      {
+        "split": "dev",
+        "path": "data/JANUS-CHAMPION-LEAGUE-ASYNC-R2-NATIVE-SCOUT-DEPLOYMENT-2026-12-13.json",
+        "blob": "d06f5a8629a4dd18a93f5e48e893c722c4d89bbe",
+        "size": 2117
+      },
+      {
+        "split": "dev",
+        "path": "data/JANUS-ESSENCE-V29-BEETLE-CONTRACT-RECOVERY-R1-2026-12-13.json",
+        "blob": "b74376ba062a13e959cfee9afec6f27b4886c538",
+        "size": 3090
+      },
+      {
+        "split": "dev",
+        "path": "data/JANUS-EPISTEMIC-ASSIMILATION-R2-DEPLOYMENT-2026-12-13.json",
+        "blob": "30f06b9bd01930c77fbafb513e123092ab322b61",
+        "size": 3873
+      },
+      {
+        "split": "held",
+        "path": "data/JANUS-INDUS-MONKEYPATCHER-RECOVERY-R1-PREPARED-2026-12-13.json",
+        "blob": "980aaa48c8e89eb618eecd47f6e7beb2086df48d",
+        "size": 7399
+      },
+      {
+        "split": "held",
+        "path": "data/JANUS-INAIHR-CHAMPION-LEAGUE-CLOSED-LOOP-R1-PREPARED-2026-12-13.json",
+        "blob": "2892e5fffd0667db7aec679e7fd2ec7306743954",
+        "size": 10448
+      },
+      {
+        "split": "held",
+        "path": "data/JANUS-META-REGISTRY-FIRST-LAW-R1-2026-12-13.json",
+        "blob": "01a23bc1d5666bf6e4dd8582f4305e39fdfdf627",
+        "size": 2365
+      },
+      {
+        "split": "held",
+        "path": "data/JANUS-ORGANIC-CONTINUITY-R12-R32-COUNTERFACTUAL-EXAM-2026-12-13.json",
+        "blob": "0eb72d47da4e4db13be7a1b61e25dcf430c1fd71",
+        "size": 2605
+      }
+    ]
+  },
+  "task": "Masked object-member JSON type classification. Target value and descendants excluded; no claim of semantic acquisition or novel factual recall.",
+  "arms": [
+    "legacy_suffix",
+    "adaptive_channels"
+  ],
+  "seeds": [
+    261,
+    262,
+    263
+  ],
+  "steps": 64,
+  "batch": 8,
+  "context": 96,
+  "controls": [
+    "same frozen native backbone, original CNN and same head architecture, same training draws and seed, matched updates",
+    "key/path frequency controls",
+    "training-only label distribution, report all class support, balanced accuracy and NLL",
+    "measure initial and final held scores, no holdout tuning",
+    "reject duplicates and nonfinite data; exact pointer type replay; preserve candidate adapter, head and AdamW state in research artifacts"
+  ],
+  "representation": "Legacy suffix vs fixed disjoint bounded root/nearest path, depth, sibling-summary and full-key channels where fit, explicit omission indicators. No target value or type supplied. Deterministic adaptive allocation, not neural selector.",
+  "admission": "None; no live modifications. Require fresh family/time separated exam with all class support, deterministic comparisons and protected skill retention before promotion.",
+  "limitations": [
+    "selected filenames by primary family, cross-document semantic overlap and incumbent exposure unknown",
+    "historical/current public documents, not prospectively generated blinded cohort",
+    "missing training classes reported; no claim for those classes",
+    "artifact is research state, not full SCOUT inheritance"
+  ]
+}
