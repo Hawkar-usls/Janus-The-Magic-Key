@@ -1,0 +1,308 @@
+{
+  "schema": "JANUS/MAGIC_KEY/REAL_RUN_SNAPSHOT/v1",
+  "source_repository": "Hawkar-usls/Janus-Demiurge",
+  "source_endpoint": "https://api.github.com/repos/Hawkar-usls/Janus-Demiurge/actions/runs?per_page=30",
+  "date": "2026-12-13",
+  "observations": [
+    {
+      "id": 49123260210,
+      "name": "JANUS Native Model",
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-13T14:44:12Z",
+      "updated_at": "2026-12-13T14:44:17Z",
+      "head_sha": "11a5198fbed5627ac4db40b8c3a74eb477365416"
+    },
+    {
+      "id": 49123179588,
+      "name": "JANUS TRUMP Research Cycle",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-13T14:43:23Z",
+      "updated_at": "2026-12-13T14:44:15Z",
+      "head_sha": "6abf1b53cc025754a2edb9983f557a5ec0934e6c"
+    },
+    {
+      "id": 49122800035,
+      "name": "JANUS Verified Outcome Learning",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-13T14:39:47Z",
+      "updated_at": "2026-12-13T14:40:59Z",
+      "head_sha": "5e2b9491bf0da5839ac06da204df8ebf66d98dd1"
+    },
+    {
+      "id": 49122683169,
+      "name": "JANUS Rex Lifecycle v1.2.2",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-13T14:38:37Z",
+      "updated_at": "2026-12-13T14:39:38Z",
+      "head_sha": "5e2b9491bf0da5839ac06da204df8ebf66d98dd1"
+    },
+    {
+      "id": 49122446188,
+      "name": "JANUS Native Model",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-13T14:36:17Z",
+      "updated_at": "2026-12-13T14:38:23Z",
+      "head_sha": "f672d73705e172671d57dd7cbe5031cb94f778c9"
+    },
+    {
+      "id": 49122317321,
+      "name": "JANUS Research Spine",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-13T14:35:05Z",
+      "updated_at": "2026-12-13T14:36:23Z",
+      "head_sha": "5fca59c906cbc5dd65e476e3cf2de10261227a1c"
+    },
+    {
+      "id": 49121848331,
+      "name": "JANUS Demiurge Conductor v1",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-13T14:30:36Z",
+      "updated_at": "2026-12-13T14:42:48Z",
+      "head_sha": "5fca59c906cbc5dd65e476e3cf2de10261227a1c"
+    },
+    {
+      "id": 49121663814,
+      "name": "JANUS Verified Outcome Learning",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-13T14:28:56Z",
+      "updated_at": "2026-12-13T14:30:00Z",
+      "head_sha": "2ecce7c4e6882688784c3822fc9adea864316c3f"
+    },
+    {
+      "id": 49121526022,
+      "name": "JANUS Rex Lifecycle v1.2.2",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-13T14:27:36Z",
+      "updated_at": "2026-12-13T14:28:37Z",
+      "head_sha": "2ecce7c4e6882688784c3822fc9adea864316c3f"
+    },
+    {
+      "id": 49121220495,
+      "name": "JANUS Native Model",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-13T14:24:40Z",
+      "updated_at": "2026-12-13T14:27:16Z",
+      "head_sha": "b4461d6d0ed81af7bbdbb72934969d404a7e7bc5"
+    },
+    {
+      "id": 49121119270,
+      "name": "JANUS Research Spine",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-13T14:23:42Z",
+      "updated_at": "2026-12-13T14:24:44Z",
+      "head_sha": "2c115bd4c4752bee8947bb11337160dd726d88c8"
+    },
+    {
+      "id": 49120827445,
+      "name": "JANUS Demiurge AURA Rowan Council",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_run",
+      "created_at": "2026-12-13T14:20:54Z",
+      "updated_at": "2026-12-13T14:21:48Z",
+      "head_sha": "2c115bd4c4752bee8947bb11337160dd726d88c8"
+    },
+    {
+      "id": 49120665931,
+      "name": "JANUS Demiurge Conductor v1",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-13T14:19:24Z",
+      "updated_at": "2026-12-13T14:31:58Z",
+      "head_sha": "2c115bd4c4752bee8947bb11337160dd726d88c8"
+    },
+    {
+      "id": 49120427423,
+      "name": "JANUS Verified Outcome Learning",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-13T14:17:02Z",
+      "updated_at": "2026-12-13T14:18:00Z",
+      "head_sha": "585fdc83758828e40c156b173a8ec03618e30cd7"
+    },
+    {
+      "id": 49120288461,
+      "name": "JANUS Rex Lifecycle v1.2.2",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-13T14:15:42Z",
+      "updated_at": "2026-12-13T14:16:50Z",
+      "head_sha": "f839421e3e1e6bcd06cb9c1f35f720d61d59eb22"
+    },
+    {
+      "id": 49119950773,
+      "name": "JANUS Native Model",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-13T14:12:31Z",
+      "updated_at": "2026-12-13T14:15:22Z",
+      "head_sha": "9b630a6b57aab42b931011496c207cb8acdc45f4"
+    },
+    {
+      "id": 49119711936,
+      "name": "JANUS Research Spine",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-13T14:10:16Z",
+      "updated_at": "2026-12-13T14:12:36Z",
+      "head_sha": "e1ff491cac1a4a2296519d488a6bd53335434ee8"
+    },
+    {
+      "id": 49119350604,
+      "name": "JANUS Demiurge Conductor v1",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "push",
+      "created_at": "2026-12-13T14:06:46Z",
+      "updated_at": "2026-12-13T14:20:52Z",
+      "head_sha": "e1ff491cac1a4a2296519d488a6bd53335434ee8"
+    },
+    {
+      "id": 49119350267,
+      "name": "JANUS Secret Persistence Guard",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "push",
+      "created_at": "2026-12-13T14:06:46Z",
+      "updated_at": "2026-12-13T14:07:33Z",
+      "head_sha": "e1ff491cac1a4a2296519d488a6bd53335434ee8"
+    },
+    {
+      "id": 49118463777,
+      "name": "JANUS Demiurge Beetle Director",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "created_at": "2026-12-13T13:58:14Z",
+      "updated_at": "2026-12-13T13:59:24Z",
+      "head_sha": "06a5e6d5c38593d406d10bff3fbc1264c1944164"
+    },
+    {
+      "id": 49118457525,
+      "name": "JANUS SENTINEL prospective real-neural-weight research admission",
+      "status": "completed",
+      "conclusion": "skipped",
+      "event": "workflow_run",
+      "created_at": "2026-12-13T13:58:10Z",
+      "updated_at": "2026-12-13T13:59:31Z",
+      "head_sha": "8e0d4aac52c6c0532f565553ee311e48629bdf23"
+    },
+    {
+      "id": 49118457509,
+      "name": "BELL renewable idle Conductor guard",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_run",
+      "created_at": "2026-12-13T13:58:10Z",
+      "updated_at": "2026-12-13T14:02:52Z",
+      "head_sha": "8e0d4aac52c6c0532f565553ee311e48629bdf23"
+    },
+    {
+      "id": 49118457413,
+      "name": "BEACON external nervous system receiver",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_run",
+      "created_at": "2026-12-13T13:58:10Z",
+      "updated_at": "2026-12-13T14:00:05Z",
+      "head_sha": "8e0d4aac52c6c0532f565553ee311e48629bdf23"
+    },
+    {
+      "id": 49118299852,
+      "name": "BELL renewable idle Conductor guard",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_run",
+      "created_at": "2026-12-13T13:56:31Z",
+      "updated_at": "2026-12-13T13:59:54Z",
+      "head_sha": "cf93a2df1860eec468ddcc306426dba5cf6191aa"
+    },
+    {
+      "id": 49118299746,
+      "name": "BEACON external nervous system receiver",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_run",
+      "created_at": "2026-12-13T13:56:31Z",
+      "updated_at": "2026-12-13T13:58:31Z",
+      "head_sha": "cf93a2df1860eec468ddcc306426dba5cf6191aa"
+    },
+    {
+      "id": 49118299740,
+      "name": "JANUS SENTINEL prospective real-neural-weight research admission",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_run",
+      "created_at": "2026-12-13T13:56:31Z",
+      "updated_at": "2026-12-13T13:59:23Z",
+      "head_sha": "cf93a2df1860eec468ddcc306426dba5cf6191aa"
+    },
+    {
+      "id": 49118292357,
+      "name": "JANUS Scout Scheduled Canary Independent Witness",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_run",
+      "created_at": "2026-12-13T13:56:26Z",
+      "updated_at": "2026-12-13T13:57:40Z",
+      "head_sha": "cf93a2df1860eec468ddcc306426dba5cf6191aa"
+    },
+    {
+      "id": 49118292352,
+      "name": "JANUS Git Life Gate",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_run",
+      "created_at": "2026-12-13T13:56:26Z",
+      "updated_at": "2026-12-13T13:57:24Z",
+      "head_sha": "cf93a2df1860eec468ddcc306426dba5cf6191aa"
+    },
+    {
+      "id": 49118292333,
+      "name": "JANUS Sentinel Cross-Repository Mesh Guardian",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_run",
+      "created_at": "2026-12-13T13:56:26Z",
+      "updated_at": "2026-12-13T13:58:08Z",
+      "head_sha": "cf93a2df1860eec468ddcc306426dba5cf6191aa"
+    },
+    {
+      "id": 49118259073,
+      "name": "JANUS Demiurge Beetle Director",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "push",
+      "created_at": "2026-12-13T13:56:06Z",
+      "updated_at": "2026-12-13T13:57:17Z",
+      "head_sha": "6fd88fc7f516d844a23c1603c3a4a8d12e14b1e6"
+    }
+  ]
+}

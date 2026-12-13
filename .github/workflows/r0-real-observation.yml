@@ -1,0 +1,22 @@
+name: MAGIC KEY R0 real observation replay
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'heritage/**'
+      - 'data/demiurge_runs_snapshot.json'
+      - 'tools/real_observation_replay.py'
+      - '.github/workflows/r0-real-observation.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 tools/verify_heritage.py
+      - run: python3 tools/real_observation_replay.py

@@ -1,0 +1,183 @@
+{
+  "schema": "JANUS/MAGIC_KEY/EXECUTABLE_HERITAGE/v1",
+  "source_repository": "Hawkar-usls/Janus-Fundamentum",
+  "source_commit": "8f3cac1215fb3d867023462af9defbea094b8644",
+  "records": [
+    {
+      "source_path": ".github/workflows/mk-bceg-r0-future-equivalence-arena.yml",
+      "sha": "f8d9cd40f99e9f1383f7923dfabaddb3fe764d4c",
+      "size": 2897,
+      "local_path": null
+    },
+    {
+      "source_path": ".github/workflows/mk-bceg-r0-future-equivalence.yml",
+      "sha": "acb5b63ec44f3233b357d644db8b9399a4da34fa",
+      "size": 2836,
+      "local_path": null
+    },
+    {
+      "source_path": ".github/workflows/mk-bceg-r1-scale-order-symbolic-congruence.yml",
+      "sha": "bc07152a627f5e93acb8c4f86d3c8a0e2f7ca05b",
+      "size": 2454,
+      "local_path": null
+    },
+    {
+      "source_path": ".github/workflows/mk-bceg-r2-hwb-sdd-portfolio.yml",
+      "sha": "58e6066a54fc28309295c24711b8b222d1622533",
+      "size": 2455,
+      "local_path": null
+    },
+    {
+      "source_path": ".github/workflows/mk-bceg-r2c-discovery-attack.yml",
+      "sha": "bff4b3e3e91a58dd69523048274c4625e625c653",
+      "size": 2468,
+      "local_path": null
+    },
+    {
+      "source_path": ".github/workflows/mk-bceg-r2d-cross-language-congruence.yml",
+      "sha": "019bc72edb007740a6c9e23b693197aeaffae299",
+      "size": 2174,
+      "local_path": null
+    },
+    {
+      "source_path": ".github/workflows/mk-bceg-r2e-cumulative-switching-monster.yml",
+      "sha": "bad23d4cc15a494e9319384425122cb26c527ea2",
+      "size": 2228,
+      "local_path": null
+    },
+    {
+      "source_path": ".github/workflows/mk-bceg-r3-deferred-transformation-debt.yml",
+      "sha": "c1662b2df25e5ea571c9b8861d8e73f83302cd24",
+      "size": 2017,
+      "local_path": null
+    },
+    {
+      "source_path": ".github/workflows/mk-bceg-r3b-operation-capability-packages.yml",
+      "sha": "94297f34b8dd281f86b33016b061790a7395a4c4",
+      "size": 2121,
+      "local_path": null
+    },
+    {
+      "source_path": ".github/workflows/mk-bceg-r3c-proof-carrying-lifecycle.yml",
+      "sha": "2d18fae80de022d13db4f2d213bdfde1871b4d54",
+      "size": 6038,
+      "local_path": null
+    },
+    {
+      "source_path": ".github/workflows/mk-bceg-r4-hostile-proof-state-portability.yml",
+      "sha": "50d53e1b6d7bede286e6be9783df7afb0572a5e8",
+      "size": 9313,
+      "local_path": null
+    },
+    {
+      "source_path": "experiments/mk_bceg/janus_mk_bceg_r0_future_equivalence.py",
+      "sha": "7e2bc6b79ad9578f4e9b6009771c38c1728e6305",
+      "size": 13881,
+      "local_path": null
+    },
+    {
+      "source_path": "experiments/mk_bceg_r0_future_equivalence_arena.py",
+      "sha": "db3d1fa6239f6621eb24a925239f0349f8e2dc9d",
+      "size": 14721,
+      "local_path": "heritage/executable/mk_bceg_r0_future_equivalence_arena.py"
+    },
+    {
+      "source_path": "experiments/mk_bceg_r1_scale_order.py",
+      "sha": "253a07921556abada4bb040853c0573fb1792e83",
+      "size": 8952,
+      "local_path": "heritage/executable/mk_bceg_r1_scale_order.py"
+    },
+    {
+      "source_path": "experiments/mk_bceg_r2_hwb_sdd_portfolio.py",
+      "sha": "cf60e4fb3d9852a8e1e96a46e6600b8390e4fbf9",
+      "size": 6951,
+      "local_path": null
+    },
+    {
+      "source_path": "experiments/mk_bceg_r2c_discovery_attack.py",
+      "sha": "30ce42abd03cdd044e836ac8078a969bf3d0077f",
+      "size": 3522,
+      "local_path": null
+    },
+    {
+      "source_path": "experiments/mk_bceg_r2d_cross_language_congruence.py",
+      "sha": "4097a4d5fa6f73a5f538f8ca038d500200ae94b7",
+      "size": 4848,
+      "local_path": null
+    },
+    {
+      "source_path": "experiments/mk_bceg_r2e_cumulative_switching_monster.py",
+      "sha": "f2b90e50d006668527128fa6527f1ac4725c58ad",
+      "size": 4715,
+      "local_path": null
+    },
+    {
+      "source_path": "experiments/mk_bceg_r3_deferred_transformation_debt.py",
+      "sha": "58d7a2ac81d93fe9f7534e7416cc5bdb53291cf3",
+      "size": 2824,
+      "local_path": null
+    },
+    {
+      "source_path": "experiments/mk_bceg_r3b_operation_capability_packages.py",
+      "sha": "41a8782b42fd0bb77468536840bf7254be24a0bb",
+      "size": 6254,
+      "local_path": null
+    },
+    {
+      "source_path": "experiments/mk_bceg_r3c_audit.py",
+      "sha": "a8e1829d1e25c5c6206f92ef274583ec0a5b37da",
+      "size": 10226,
+      "local_path": null
+    },
+    {
+      "source_path": "experiments/mk_bceg_r3c_producer.py",
+      "sha": "bdef1bfb7fad67886a494da85102b87fbbbe5775",
+      "size": 15219,
+      "local_path": null
+    },
+    {
+      "source_path": "experiments/mk_bceg_r3c_replay_verifier.py",
+      "sha": "0d9423fce89e15226bd36d8ba0021d58098e1df4",
+      "size": 12352,
+      "local_path": null
+    },
+    {
+      "source_path": "experiments/mk_bceg_r4_audit.py",
+      "sha": "3817c6f918c97d7bfda2d3f658862eabd0ce80d4",
+      "size": 7146,
+      "local_path": null
+    },
+    {
+      "source_path": "experiments/mk_bceg_r4_hostile_attacks.py",
+      "sha": "cb52ca0d7061694e413475aa541cdbc1bb33e394",
+      "size": 11128,
+      "local_path": null
+    },
+    {
+      "source_path": "experiments/mk_bceg_r4_producer.py",
+      "sha": "16d8b59a3b3d4edaa8d5cb971868b02b90ddc8a2",
+      "size": 14757,
+      "local_path": null
+    },
+    {
+      "source_path": "experiments/mk_bceg_r4_replay_verifier.py",
+      "sha": "ef4b340cb6f3b4b8158aac46a269d5438b9fa591",
+      "size": 21804,
+      "local_path": null
+    },
+    {
+      "source_path": "experiments/mk_bceg_r4_switch_storm.py",
+      "sha": "38b8f6f2571dc9979fec47fec5142f4c9604cf48",
+      "size": 5217,
+      "local_path": null
+    },
+    {
+      "source_path": "experiments/mk_bceg_r4_verification_scaling.py",
+      "sha": "f358d3d7b10a205792555ae18d0259b994249437",
+      "size": 3420,
+      "local_path": null
+    }
+  ],
+  "status": "PARTIAL_RESTORE; original workflows are not enabled",
+  "execution_boundary": "Only reviewed R1 Mgr imported by current real-data benchmark; R0 archival; no historical workflow runs automatically"
+}

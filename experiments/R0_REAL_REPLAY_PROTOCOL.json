@@ -1,0 +1,7 @@
+{
+  "schema": "JANUS/MAGIC_KEY/REAL_REPLAY_PROTOCOL/v1",
+  "date": "2026-12-13",
+  "method": "Use reviewed original R1 ROBDD manager to encode exact truth tables for observed record queries. Compare fixed variable order with all permutations on frozen corpus, charge search and replay time.",
+  "gate": "All predicates and unused index positions exactly reconstructed for all orders; no claim of improvement if best equals fixed. Node count only.",
+  "scope": "read-only real metadata; no training, no permissions change, no live conductor integration"
+}
