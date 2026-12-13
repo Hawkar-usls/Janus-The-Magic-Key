@@ -1,0 +1,288 @@
+{
+  "schema_version": "2.0.0",
+  "record_id": "mk.r1.mae.evaluation",
+  "record_version": "1.0.0",
+  "claim": {
+    "id": "claim.r1.general_advantage",
+    "version": "1.0.0",
+    "statement": "Reconstructed test proposition: the adaptive R1 selector outperforms both raw byte neural input and the grouped workflow median on this frozen holdout.",
+    "subject": "R1 adaptive representation selector",
+    "predicate": "has_lower_mae_than_both_controls",
+    "object": {
+      "kind": "proposition",
+      "value": "raw byte neural arm and workflow-name median"
+    },
+    "scope": {
+      "population": "60 heldout completed DEMIURGE runs in R1 frozen corpus",
+      "conditions": [
+        "178 training rows",
+        "58 development rows",
+        "3 neural seeds",
+        "group median added after original exam"
+      ],
+      "time_interval": {
+        "start": null,
+        "end": null
+      }
+    },
+    "assumptions": [
+      "Reported MAE metrics share the same held cohort"
+    ],
+    "variables": [
+      {
+        "name": "mae",
+        "unit": "s",
+        "role": "outcome"
+      }
+    ],
+    "alternatives": [
+      "The simpler grouped rule is preferable for this task"
+    ],
+    "falsifiable_by": [
+      "criterion.lower_than_median"
+    ]
+  },
+  "evidence": {
+    "observations": [
+      {
+        "id": "obs.adaptive",
+        "source": {
+          "repository": "Hawkar-usls/janus-meta-registry",
+          "commit": "323912d25d7d4b38825687f84c2b7b6289a8b0a1",
+          "path": "data/JANUS-THE-MAGIC-KEY-R1-ADAPTIVE-REPRESENTATION-RESULT-2026-12-13.json",
+          "blob": "a2a2fadddc7892750000bcc4de25f43200f413ac",
+          "pointer": "/result/means/adaptive"
+        },
+        "method": "mean across three seeds",
+        "recorded_on": "2026-12-13",
+        "quantity": {
+          "value": 80.49997578880127,
+          "unit": "s",
+          "uncertainty": {
+            "kind": "unknown",
+            "lower": null,
+            "upper": null,
+            "method": null
+          }
+        },
+        "conditions": [
+          "frozen R1 temporal holdout of 60 records"
+        ],
+        "quality_flags": [
+          "retrospective",
+          "no confidence interval"
+        ]
+      },
+      {
+        "id": "obs.raw",
+        "source": {
+          "repository": "Hawkar-usls/janus-meta-registry",
+          "commit": "323912d25d7d4b38825687f84c2b7b6289a8b0a1",
+          "path": "data/JANUS-THE-MAGIC-KEY-R1-ADAPTIVE-REPRESENTATION-RESULT-2026-12-13.json",
+          "blob": "a2a2fadddc7892750000bcc4de25f43200f413ac",
+          "pointer": "/result/means/raw_json_byte_histogram"
+        },
+        "method": "mean across three seeds",
+        "recorded_on": "2026-12-13",
+        "quantity": {
+          "value": 91.08081623975224,
+          "unit": "s",
+          "uncertainty": {
+            "kind": "unknown",
+            "lower": null,
+            "upper": null,
+            "method": null
+          }
+        },
+        "conditions": [
+          "frozen R1 temporal holdout of 60 records"
+        ],
+        "quality_flags": [
+          "retrospective",
+          "no confidence interval"
+        ]
+      },
+      {
+        "id": "obs.median",
+        "source": {
+          "repository": "Hawkar-usls/janus-meta-registry",
+          "commit": "323912d25d7d4b38825687f84c2b7b6289a8b0a1",
+          "path": "data/JANUS-THE-MAGIC-KEY-R1-ADAPTIVE-REPRESENTATION-RESULT-2026-12-13.json",
+          "blob": "a2a2fadddc7892750000bcc4de25f43200f413ac",
+          "pointer": "/posthoc_diagnostic/name_median_mae_seconds"
+        },
+        "method": "training-only grouped median, posthoc control",
+        "recorded_on": "2026-12-13",
+        "quantity": {
+          "value": 39.608333333333334,
+          "unit": "s",
+          "uncertainty": {
+            "kind": "unknown",
+            "lower": null,
+            "upper": null,
+            "method": null
+          }
+        },
+        "conditions": [
+          "frozen R1 temporal holdout of 60 records"
+        ],
+        "quality_flags": [
+          "retrospective",
+          "no confidence interval",
+          "posthoc"
+        ]
+      }
+    ],
+    "counterexamples": [
+      {
+        "id": "ce.group_median",
+        "claim_ref": "claim.r1.general_advantage",
+        "evidence_refs": [
+          "obs.adaptive",
+          "obs.median"
+        ],
+        "effect": "refutes",
+        "conditions": [
+          "this cohort only; retrospective control"
+        ],
+        "assessment_ref": "assessment.r1"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "id": "rel.median",
+      "type": "contradicts",
+      "participants": [
+        {
+          "ref": "ce.group_median",
+          "role": "subject"
+        },
+        {
+          "ref": "claim.r1.general_advantage",
+          "role": "object"
+        }
+      ],
+      "source": {
+        "repository": "Hawkar-usls/janus-meta-registry",
+        "commit": "323912d25d7d4b38825687f84c2b7b6289a8b0a1",
+        "path": "data/JANUS-THE-MAGIC-KEY-R1-ADAPTIVE-REPRESENTATION-RESULT-2026-12-13.json",
+        "blob": "a2a2fadddc7892750000bcc4de25f43200f413ac",
+        "pointer": "/posthoc_diagnostic"
+      },
+      "weight": null
+    }
+  ],
+  "assessment": [
+    {
+      "id": "assessment.r1",
+      "claim_ref": "claim.r1.general_advantage",
+      "evidence_refs": [
+        "obs.adaptive",
+        "obs.raw",
+        "obs.median"
+      ],
+      "status": "refuted",
+      "assessor": "Magic Key research audit (derived from recorded R1 results)",
+      "assessed_on": "2026-12-13",
+      "method": "direct comparison of observed MAE; not independent replication",
+      "confidence": {
+        "value": null,
+        "scale": "unassigned",
+        "method": null,
+        "assessor": null,
+        "calibration": {
+          "status": "not_assessed",
+          "reference": null
+        }
+      },
+      "uncertainty": [
+        {
+          "kind": "epistemic",
+          "description": "Generalization beyond this cohort unknown."
+        }
+      ],
+      "limitations": [
+        "retrospective time split; not live future prospective exam",
+        "new small research models, not inherited SCOUT agents",
+        "selector is a development-trained categorical rule, not neural network",
+        "feature hash is lossy; no lossless content claim",
+        "weights not serialized in R1",
+        "no live organism integration or promotion"
+      ],
+      "criteria_refs": [
+        "criterion.lower_than_median"
+      ]
+    }
+  ],
+  "provenance": {
+    "created_on": "2026-12-13",
+    "author": "MAGIC KEY research schema migration",
+    "parents": [],
+    "supersedes": [],
+    "sources": [
+      {
+        "repository": "Hawkar-usls/janus-meta-registry",
+        "commit": "323912d25d7d4b38825687f84c2b7b6289a8b0a1",
+        "path": "data/JANUS-THE-MAGIC-KEY-R1-ADAPTIVE-REPRESENTATION-RESULT-2026-12-13.json",
+        "blob": "a2a2fadddc7892750000bcc4de25f43200f413ac",
+        "pointer": ""
+      }
+    ]
+  },
+  "future": {
+    "criteria": [
+      {
+        "id": "criterion.lower_than_median",
+        "metric": "adaptive MAE minus grouped median MAE",
+        "unit": "s",
+        "comparison": "lt",
+        "threshold": 0,
+        "protocol": {
+          "repository": "Hawkar-usls/janus-meta-registry",
+          "commit": "323912d25d7d4b38825687f84c2b7b6289a8b0a1",
+          "path": "data/JANUS-THE-MAGIC-KEY-R1-ADAPTIVE-REPRESENTATION-RESULT-2026-12-13.json",
+          "blob": "a2a2fadddc7892750000bcc4de25f43200f413ac",
+          "pointer": "/posthoc_diagnostic"
+        }
+      }
+    ],
+    "predictions": []
+  },
+  "representation": {
+    "mode": "json_tree",
+    "alternatives": [
+      "graph",
+      "tensor",
+      "text"
+    ],
+    "selection": {
+      "policy_id": "mk.fixed.research",
+      "version": "1.0.0",
+      "method": "fixed JSON for audit; no learned selection claim",
+      "cost_budget": {
+        "max_bytes": 100000,
+        "max_nodes": 10000
+      },
+      "status": "fixed"
+    },
+    "transformations": []
+  },
+  "lifecycle": {
+    "status": "active",
+    "revision_reason": "Schema migration of real R1 negative control; proposition reconstructed after experiment, not a preregistration.",
+    "history": [
+      {
+        "repository": "Hawkar-usls/janus-meta-registry",
+        "commit": "323912d25d7d4b38825687f84c2b7b6289a8b0a1",
+        "path": "data/JANUS-THE-MAGIC-KEY-R1-ADAPTIVE-REPRESENTATION-RESULT-2026-12-13.json",
+        "blob": "a2a2fadddc7892750000bcc4de25f43200f413ac",
+        "pointer": ""
+      }
+    ]
+  },
+  "authority": {
+    "mode": "advisory_only",
+    "execution_granted": false
+  }
+}

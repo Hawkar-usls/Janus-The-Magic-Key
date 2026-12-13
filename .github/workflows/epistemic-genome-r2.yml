@@ -1,0 +1,31 @@
+name: MAGIC KEY epistemic genome R2 contract
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'schemas/epistemic_genome_r2.schema.json'
+      - 'examples/r1_real_epistemic_genome.json'
+      - 'tools/verify_epistemic_genome.py'
+      - '.github/workflows/epistemic-genome-r2.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  contract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: Hawkar-usls/janus-meta-registry
+          ref: 323912d25d7d4b38825687f84c2b7b6289a8b0a1
+          path: _registry
+          persist-credentials: false
+          sparse-checkout: |
+            /data/JANUS-THE-MAGIC-KEY-R1-ADAPTIVE-REPRESENTATION-RESULT-2026-12-13.json
+          sparse-checkout-cone-mode: false
+      - run: python3 -m pip install jsonschema==4.23.0
+      - run: python3 tools/verify_epistemic_genome.py
