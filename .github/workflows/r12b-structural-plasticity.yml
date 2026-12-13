@@ -1,0 +1,69 @@
+name: MAGIC KEY R1.2B native structural plasticity
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/r12b_structural_plasticity.py'
+      - '.github/workflows/r12b-structural-plasticity.yml'
+permissions:
+  contents: read
+concurrency:
+  group: magic-key-r12b
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: 5e2b9491bf0da5839ac06da204df8ebf66d98dd1
+          path: _native
+          persist-credentials: false
+          sparse-checkout: |
+            /janus_model/*.py
+            /janus_model/extensions/*.py
+            /janus_model/checkpoints/promoted.pt
+            /tools/json_structural_intelligence_r12.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: Hawkar-usls/janus-meta-registry
+          ref: 82d6f2a2e72e53c7789bb27fe856f52e252918dd
+          path: _registry
+          persist-credentials: false
+          sparse-checkout: |
+            /data/JANUS-AGAPE-FIRST-VALID-SEEDER-R1-DEPLOYMENT-2026-12-13.json
+            /data/JANUS-ARCUS-INTERIOR-SELECTIVUS-R1-INDEPENDENT-REPLAY-2026-12-13.json
+            /data/JANUS-NIMB-SWARM-R2A-VERIFIED-REINCARNATION-2026-12-13.json
+            /data/JANUS-PARADOX-HEREDITARY-RECOVERY-R4-2026-12-13.json
+            /data/JANUS-HERO-R2-EXHAUSTIVE-ADAPTIVE-LEARNING-2026-12-13.json
+            /data/JANUS-ROADMAP-S01-HEREDITARY-INVENTORY-2026-12-13-R2.json
+            /data/JANUS-ANTI-DOMINANCE-NATIVE-LEARNING-HOMEOSTASIS-R65D-2026-12-13.json
+            /data/JANUS-CHAMPION-LEAGUE-ASYNC-R2-NATIVE-SCOUT-DEPLOYMENT-2026-12-13.json
+            /data/JANUS-ESSENCE-V29-BEETLE-CONTRACT-RECOVERY-R1-2026-12-13.json
+            /data/JANUS-EPISTEMIC-ASSIMILATION-R2-DEPLOYMENT-2026-12-13.json
+            /data/JANUS-INDUS-MONKEYPATCHER-RECOVERY-R1-PREPARED-2026-12-13.json
+            /data/JANUS-INAIHR-CHAMPION-LEAGUE-CLOSED-LOOP-R1-PREPARED-2026-12-13.json
+            /data/JANUS-META-REGISTRY-FIRST-LAW-R1-2026-12-13.json
+            /data/JANUS-ORGANIC-CONTINUITY-R12-R32-COUNTERFACTUAL-EXAM-2026-12-13.json
+          sparse-checkout-cone-mode: false
+      - name: Install CPU runtime
+        run: python3 -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+      - name: Native structural experiment
+        env:
+          OMP_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+        run: python3 tools/r12b_structural_plasticity.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: magic-key-native-r12b-${{ github.run_id }}
+          path: research_output/
+          if-no-files-found: warn
+          retention-days: 14
