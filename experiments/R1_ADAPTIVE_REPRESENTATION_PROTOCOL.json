@@ -1,0 +1,34 @@
+{
+  "schema": "JANUS/MAGIC_KEY/R1_ADAPTIVE_REPRESENTATION/v1",
+  "date": "2026-12-13",
+  "status": "FROZEN_BEFORE_DATA_COLLECTION",
+  "task": "Predict elapsed observed workflow time from metadata available at workflow creation; compare representation selection for newly initialized small neural research agents.",
+  "target": "updated_at minus run_started_at for completed runs; proxy, not pure runner CPU time",
+  "features": [
+    "name",
+    "event"
+  ],
+  "arms": [
+    "raw_json_byte_histogram",
+    "typed_field_hash",
+    "hybrid"
+  ],
+  "seeds": [
+    241,
+    242,
+    243
+  ],
+  "dimensions": 64,
+  "hidden": 12,
+  "epochs": 18,
+  "split": "chronological 60/20/20 by created_at; purge earlier rows whose updated_at is not before next split start",
+  "selector": "validation MAE by name if at least five validation observations, else global validation MAE; freeze before heldout evaluation; compare fixed raw and globally selected arm",
+  "controls": [
+    "identical training rows, seeds, architecture, optimization budget",
+    "median training duration",
+    "no status/conclusion/updated_at/ID features",
+    "record total costs",
+    "no production promotion"
+  ],
+  "scientific_boundary": "retrospective temporal holdout, not prospective live deployment; no incumbent model training; no security policy changes"
+}
