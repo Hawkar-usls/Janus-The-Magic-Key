@@ -1,0 +1,152 @@
+{
+  "schema": "JANUS/MAGIC_KEY/JSON_HERITAGE_SWEEP/v1",
+  "date": "2026-12-13",
+  "status": "PARTIAL_INDEXED_DEFAULT_BRANCH_SWEEP",
+  "accessible_repositories_listed": 61,
+  "search_terms": [
+    "SemanticQuantum",
+    "JSON_GENOME",
+    "JSON_SCHEMA_EXPLORER",
+    "JSON_MEMORY_PACKET",
+    "JSON_ORIGIN_AUTHORITY",
+    "MAGIC_KEY",
+    "REPRESENTATION_GRAMMAR",
+    "quantum_core.py",
+    "JSON schema",
+    "json_convolution_attention",
+    "json_causal_convolution",
+    "schema_explorer",
+    "json rails",
+    "json_origin",
+    "json genome",
+    "ZimAgentMemoryPacket",
+    "json graph",
+    "json semantic",
+    "JSON-STRUCTURAL"
+  ],
+  "records": [
+    {
+      "repository": "Hawkar-usls/Janus-Demiurge",
+      "commit": "f672d73705e172671d57dd7cbe5031cb94f778c9",
+      "path": "archaeology/nas_early_cores_20261031/quantum_core.py",
+      "mechanism": "SemanticQuantum",
+      "evidence": "READ_PARTIAL",
+      "next": "Legacy pickle/network dependency; audit and extract safe pure math before reuse",
+      "url": "https://github.com/Hawkar-usls/Janus-Demiurge/blob/f672d73705e172671d57dd7cbe5031cb94f778c9/archaeology/nas_early_cores_20261031/quantum_core.py"
+    },
+    {
+      "repository": "Hawkar-usls/Janus-Demiurge",
+      "commit": "5e2b9491bf0da5839ac06da204df8ebf66d98dd1",
+      "path": "tools/json_convolution_attention_r1.py",
+      "mechanism": "JSON causal convolution",
+      "evidence": "READ_FULL",
+      "next": "Original model and matched adapter controls; inspect receipts",
+      "url": "https://github.com/Hawkar-usls/Janus-Demiurge/blob/5e2b9491bf0da5839ac06da204df8ebf66d98dd1/tools/json_convolution_attention_r1.py"
+    },
+    {
+      "repository": "Hawkar-usls/Janus-Demiurge",
+      "commit": "5e2b9491bf0da5839ac06da204df8ebf66d98dd1",
+      "path": "tools/json_structural_intelligence_r12.py",
+      "mechanism": "Structural intelligence R1.2",
+      "evidence": "READ_FULL",
+      "next": "Prior field type experiment; reuse inherited checkpoint only after independent evaluation",
+      "url": "https://github.com/Hawkar-usls/Janus-Demiurge/blob/5e2b9491bf0da5839ac06da204df8ebf66d98dd1/tools/json_structural_intelligence_r12.py"
+    },
+    {
+      "repository": "Hawkar-usls/TOPA",
+      "commit": "e9d5c5e03d1901a2541efe232197888841762681",
+      "path": "tools/topa_json_rails.py",
+      "mechanism": "JSON rails",
+      "evidence": "READ_PARTIAL",
+      "next": "Streaming, compression, semantic record hash; strict duplicate-key/numeric audit needed",
+      "url": "https://github.com/Hawkar-usls/TOPA/blob/e9d5c5e03d1901a2541efe232197888841762681/tools/topa_json_rails.py"
+    },
+    {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "aae6a928983e2a4f655d9c878bfe3dccfdbdd0a3",
+      "path": "data/JANUS-LOSSLESS-ORIGIN-DERIVATION-AUTHORITY-MACHINE-v1.0.json",
+      "mechanism": "LODA",
+      "evidence": "SEARCH_HIT",
+      "next": "Audit provenance",
+      "url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/aae6a928983e2a4f655d9c878bfe3dccfdbdd0a3/data/JANUS-LOSSLESS-ORIGIN-DERIVATION-AUTHORITY-MACHINE-v1.0.json"
+    },
+    {
+      "repository": "Hawkar-usls/Hrain",
+      "commit": "fe86fcf6773da911ed514b266eebbde6039b5277",
+      "path": "legacy/nas-i0-a15/temple_build_graph.py",
+      "mechanism": "Temple graph",
+      "evidence": "SEARCH_HIT",
+      "next": "Graph projection",
+      "url": "https://github.com/Hawkar-usls/Hrain/blob/fe86fcf6773da911ed514b266eebbde6039b5277/legacy/nas-i0-a15/temple_build_graph.py"
+    },
+    {
+      "repository": "Hawkar-usls/Hrain",
+      "commit": "fe86fcf6773da911ed514b266eebbde6039b5277",
+      "path": "tools/janus_full_json_relations.py",
+      "mechanism": "Native reference extraction",
+      "evidence": "CROSS_REFERENCE",
+      "next": "Verify source pin and read-only authority",
+      "url": "https://github.com/Hawkar-usls/Hrain/blob/fe86fcf6773da911ed514b266eebbde6039b5277/tools/janus_full_json_relations.py"
+    },
+    {
+      "repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "commit": "a0a9d592bedd44bc99503dffa757089f7c71d7f3",
+      "path": "firmware/zim_geek/Zim.ino",
+      "mechanism": "ZimAgentMemoryPacket",
+      "evidence": "SEARCH_HIT",
+      "next": "No firmware deployment",
+      "url": "https://github.com/Hawkar-usls/janus-distributed-ai-swarm/blob/a0a9d592bedd44bc99503dffa757089f7c71d7f3/firmware/zim_geek/Zim.ino"
+    },
+    {
+      "repository": "Hawkar-usls/Janus-Demiurge",
+      "commit": "5e2b9491bf0da5839ac06da204df8ebf66d98dd1",
+      "path": "protocol/ESSENCE_GENOME-v0.1.json",
+      "mechanism": "ESSENCE genome",
+      "evidence": "SEARCH_HIT",
+      "next": "Identity and inheritance",
+      "url": "https://github.com/Hawkar-usls/Janus-Demiurge/blob/5e2b9491bf0da5839ac06da204df8ebf66d98dd1/protocol/ESSENCE_GENOME-v0.1.json"
+    },
+    {
+      "repository": "Hawkar-usls/AIFC",
+      "commit": "2d7b09ea6b628bb268ccf6fd8a4296a2e96298f4",
+      "path": "reference/verifier/schema_runtime.py",
+      "mechanism": "Schema runtime",
+      "evidence": "SEARCH_HIT",
+      "next": "Contract validation",
+      "url": "https://github.com/Hawkar-usls/AIFC/blob/2d7b09ea6b628bb268ccf6fd8a4296a2e96298f4/reference/verifier/schema_runtime.py"
+    },
+    {
+      "repository": "Hawkar-usls/The-Voice-of-Janus",
+      "commit": "15428c65ac8a1564ffab83a4aec5db5c9c095b82",
+      "path": "src/json_record.py",
+      "mechanism": "JSON record",
+      "evidence": "SEARCH_HIT",
+      "next": "Native speech records",
+      "url": "https://github.com/Hawkar-usls/The-Voice-of-Janus/blob/15428c65ac8a1564ffab83a4aec5db5c9c095b82/src/json_record.py"
+    },
+    {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "aae6a928983e2a4f655d9c878bfe3dccfdbdd0a3",
+      "path": "experiments/chrono_dna/r4/benchmark.js",
+      "mechanism": "Chrono DNA",
+      "evidence": "SEARCH_HIT",
+      "next": "Temporal representation",
+      "url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/aae6a928983e2a4f655d9c878bfe3dccfdbdd0a3/experiments/chrono_dna/r4/benchmark.js"
+    },
+    {
+      "repository": "Hawkar-usls/janus-meta-registry",
+      "commit": "aae6a928983e2a4f655d9c878bfe3dccfdbdd0a3",
+      "path": "K2.json",
+      "mechanism": "K2",
+      "evidence": "READ_PARTIAL",
+      "next": "Do not conflate wire and mathematical semantics",
+      "url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/aae6a928983e2a4f655d9c878bfe3dccfdbdd0a3/K2.json"
+    }
+  ],
+  "limitations": [
+    "Indexed search is capped and not exhaustive; zero hits do not prove absence.",
+    "No complete per-repo tree/branch audit; no archives outside GitHub inspected.",
+    "Read partial sources are not executed; claims not promoted.",
+    "Existing neural receipts still need review."
+  ]
+}
