@@ -1,0 +1,270 @@
+{
+  "schema": "JANUS/MAGIC_KEY/HERITAGE/v1",
+  "date": "2026-12-13",
+  "source_repository": "Hawkar-usls/janus-meta-registry",
+  "source_commit": "60f092242e035298c4ee49874011a71c6b5e639a",
+  "scope": "research/the_magic_key; inventory only, not full project audit",
+  "records": [
+    {
+      "name": "README.md",
+      "source_path": "research/the_magic_key/README.md",
+      "git_blob_sha": "473a0e909350e414b58b27e2739f110a3d30a0ff",
+      "bytes": 3269,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/README.md",
+      "local_path": "heritage/original/README.md",
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "bceg_magic_key_typed_proof_state_compiler.v1.json",
+      "source_path": "research/the_magic_key/bceg_magic_key_typed_proof_state_compiler.v1.json",
+      "git_blob_sha": "10461ad33736b59be928ab552ba3e4dd52cd6822",
+      "bytes": 11117,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/bceg_magic_key_typed_proof_state_compiler.v1.json",
+      "local_path": "heritage/original/bceg_magic_key_typed_proof_state_compiler.v1.json",
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "experiments.v1.json",
+      "source_path": "research/the_magic_key/experiments.v1.json",
+      "git_blob_sha": "d76fde6a717a35d43be7a3e576236ca9f57a37ea",
+      "bytes": 3816,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/experiments.v1.json",
+      "local_path": "heritage/original/experiments.v1.json",
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "janus_trump_p_vs_np_direct_challenge_r0_receipt_2026-08-30.v1.json",
+      "source_path": "research/the_magic_key/janus_trump_p_vs_np_direct_challenge_r0_receipt_2026-08-30.v1.json",
+      "git_blob_sha": "a189ac7023e8a7eae4f0b1c7f032914c4c8baa3d",
+      "bytes": 2539,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/janus_trump_p_vs_np_direct_challenge_r0_receipt_2026-08-30.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "json_anatomy_ru.v1.json",
+      "source_path": "research/the_magic_key/json_anatomy_ru.v1.json",
+      "git_blob_sha": "37b400b5637c7df2e5a83cab044bd28773697f6b",
+      "bytes": 22660,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/json_anatomy_ru.v1.json",
+      "local_path": "heritage/original/json_anatomy_ru.v1.json",
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "lighthouse_r1_conditional_spectral_information_gate.v1.json",
+      "source_path": "research/the_magic_key/lighthouse_r1_conditional_spectral_information_gate.v1.json",
+      "git_blob_sha": "861ac8e08b0158b68800ce5b21385ff9b991b91e",
+      "bytes": 7698,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/lighthouse_r1_conditional_spectral_information_gate.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "lighthouse_spectral_memory_welfare_bridge.v1.json",
+      "source_path": "research/the_magic_key/lighthouse_spectral_memory_welfare_bridge.v1.json",
+      "git_blob_sha": "87cc07f998c51febb6fe00f10e7f4336e3bba8a0",
+      "bytes": 11127,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/lighthouse_spectral_memory_welfare_bridge.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "meta_properties_hypotheses.v1.json",
+      "source_path": "research/the_magic_key/meta_properties_hypotheses.v1.json",
+      "git_blob_sha": "b7df65c301bb94d67062a0e3597d11d9e69bee40",
+      "bytes": 5166,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/meta_properties_hypotheses.v1.json",
+      "local_path": "heritage/original/meta_properties_hypotheses.v1.json",
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "mk_bceg_r0_future_equivalence_arena_result.v1.json",
+      "source_path": "research/the_magic_key/mk_bceg_r0_future_equivalence_arena_result.v1.json",
+      "git_blob_sha": "d4a80f64d909958237682a5a6cf09f4abf21a618",
+      "bytes": 2312,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/mk_bceg_r0_future_equivalence_arena_result.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "mk_bceg_r0_future_equivalence_result.v1.json",
+      "source_path": "research/the_magic_key/mk_bceg_r0_future_equivalence_result.v1.json",
+      "git_blob_sha": "1acec410c44b1dfc0ff774216ab1fc301139f0b9",
+      "bytes": 2878,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/mk_bceg_r0_future_equivalence_result.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "mk_bceg_r0_reconciliation_primary_plus_repro.v1.json",
+      "source_path": "research/the_magic_key/mk_bceg_r0_reconciliation_primary_plus_repro.v1.json",
+      "git_blob_sha": "3343d59f41203a924b989b2376aad2060525db33",
+      "bytes": 1908,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/mk_bceg_r0_reconciliation_primary_plus_repro.v1.json",
+      "local_path": "heritage/original/mk_bceg_r0_reconciliation_primary_plus_repro.v1.json",
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "mk_bceg_r1_scale_order_symbolic_congruence_result.v1.json",
+      "source_path": "research/the_magic_key/mk_bceg_r1_scale_order_symbolic_congruence_result.v1.json",
+      "git_blob_sha": "03c581b4aa30fa5d87888c89e53805a0e4d4f58c",
+      "bytes": 1984,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/mk_bceg_r1_scale_order_symbolic_congruence_result.v1.json",
+      "local_path": "heritage/original/mk_bceg_r1_scale_order_symbolic_congruence_result.v1.json",
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "mk_bceg_r2_hwb_sdd_portfolio_result.v1.json",
+      "source_path": "research/the_magic_key/mk_bceg_r2_hwb_sdd_portfolio_result.v1.json",
+      "git_blob_sha": "a963ddc28e2d3934bd488e368bac4291fd7e3d73",
+      "bytes": 3009,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/mk_bceg_r2_hwb_sdd_portfolio_result.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "mk_bceg_r2c_discovery_attack_result.v1.json",
+      "source_path": "research/the_magic_key/mk_bceg_r2c_discovery_attack_result.v1.json",
+      "git_blob_sha": "8c6f5c6b1b233bc4ba923ceb325f4e92603f825e",
+      "bytes": 2251,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/mk_bceg_r2c_discovery_attack_result.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "mk_bceg_r2d_cross_language_congruence_result.v1.json",
+      "source_path": "research/the_magic_key/mk_bceg_r2d_cross_language_congruence_result.v1.json",
+      "git_blob_sha": "31614c9dbd4af92d55dcee0753be40597ae9d6ab",
+      "bytes": 2238,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/mk_bceg_r2d_cross_language_congruence_result.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "mk_bceg_r2e_cumulative_switching_monster_result.v1.json",
+      "source_path": "research/the_magic_key/mk_bceg_r2e_cumulative_switching_monster_result.v1.json",
+      "git_blob_sha": "41ac846f4cf79c9d74ae7c006160f5061f8a462f",
+      "bytes": 2398,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/mk_bceg_r2e_cumulative_switching_monster_result.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "mk_bceg_r3_deferred_transformation_debt_result.v1.json",
+      "source_path": "research/the_magic_key/mk_bceg_r3_deferred_transformation_debt_result.v1.json",
+      "git_blob_sha": "57c685c042fdb30f0cc12097ef96ede2599a1f76",
+      "bytes": 2238,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/mk_bceg_r3_deferred_transformation_debt_result.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "mk_bceg_r3c_proof_carrying_lifecycle_result.v1.json",
+      "source_path": "research/the_magic_key/mk_bceg_r3c_proof_carrying_lifecycle_result.v1.json",
+      "git_blob_sha": "243774d5b8bd7d92214dbe0617418cd58067cc80",
+      "bytes": 3371,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/mk_bceg_r3c_proof_carrying_lifecycle_result.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "mk_bceg_r4_hostile_proof_state_portability_result.v1.json",
+      "source_path": "research/the_magic_key/mk_bceg_r4_hostile_proof_state_portability_result.v1.json",
+      "git_blob_sha": "059713113aeebc8024765fdc62695f1d54ebbb55",
+      "bytes": 7090,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/mk_bceg_r4_hostile_proof_state_portability_result.v1.json",
+      "local_path": "heritage/original/mk_bceg_r4_hostile_proof_state_portability_result.v1.json",
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "psycoholic_we_will_make_you_happy_choice_preserving_function.v1.json",
+      "source_path": "research/the_magic_key/psycoholic_we_will_make_you_happy_choice_preserving_function.v1.json",
+      "git_blob_sha": "8d2ba30038d791ce29fc690cbce3059c27ae3d2e",
+      "bytes": 15202,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/psycoholic_we_will_make_you_happy_choice_preserving_function.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "r5_universal_polynomial_route_law_internal_semantic_sweep_2026-08-31.v1.json",
+      "source_path": "research/the_magic_key/r5_universal_polynomial_route_law_internal_semantic_sweep_2026-08-31.v1.json",
+      "git_blob_sha": "d45c95e81977f09531fef6e05953ad3f564c83ac",
+      "bytes": 28139,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/r5_universal_polynomial_route_law_internal_semantic_sweep_2026-08-31.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "snap_the_power_capability_self_model.v1.json",
+      "source_path": "research/the_magic_key/snap_the_power_capability_self_model.v1.json",
+      "git_blob_sha": "1e5db4b8518067c301e2d6941f7aa05f0afd15df",
+      "bytes": 12723,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/snap_the_power_capability_self_model.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "the_magic_key.v1.json",
+      "source_path": "research/the_magic_key/the_magic_key.v1.json",
+      "git_blob_sha": "e651e7368974424db0f47922f8bcaf4536872350",
+      "bytes": 6463,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/the_magic_key.v1.json",
+      "local_path": "heritage/original/the_magic_key.v1.json",
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "topa_spider_arxiv_json_sweep.v1.json",
+      "source_path": "research/the_magic_key/topa_spider_arxiv_json_sweep.v1.json",
+      "git_blob_sha": "834f7e8658fef6c191af17f808ef0ecb42fd59dc",
+      "bytes": 16548,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/topa_spider_arxiv_json_sweep.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "topa_spider_arxiv_lighthouse_max_sweep_2026-08-30.v1.json",
+      "source_path": "research/the_magic_key/topa_spider_arxiv_lighthouse_max_sweep_2026-08-30.v1.json",
+      "git_blob_sha": "39a33baae288e18ec6dc58524bbffcb3c7a9d786",
+      "bytes": 18877,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/topa_spider_arxiv_lighthouse_max_sweep_2026-08-30.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "topa_spider_arxiv_universal_polynomial_route_laws_2026-08-31.v1.json",
+      "source_path": "research/the_magic_key/topa_spider_arxiv_universal_polynomial_route_laws_2026-08-31.v1.json",
+      "git_blob_sha": "bddbb00735aac0cc1896d8cc9507221c331582f3",
+      "bytes": 15861,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/topa_spider_arxiv_universal_polynomial_route_laws_2026-08-31.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "topa_spider_prior_art_map.v1.json",
+      "source_path": "research/the_magic_key/topa_spider_prior_art_map.v1.json",
+      "git_blob_sha": "48279f9e3828ded8457db87f832915b73f829c24",
+      "bytes": 5339,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/topa_spider_prior_art_map.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "topa_spider_spiral_2026-08-30_21-12.v1.json",
+      "source_path": "research/the_magic_key/topa_spider_spiral_2026-08-30_21-12.v1.json",
+      "git_blob_sha": "5089939eca945d80fd7ed7450496e32e38e0ffe6",
+      "bytes": 15190,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/topa_spider_spiral_2026-08-30_21-12.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    },
+    {
+      "name": "unchained_melody_9999in1_seagull_memory_anchor_function.v1.json",
+      "source_path": "research/the_magic_key/unchained_melody_9999in1_seagull_memory_anchor_function.v1.json",
+      "git_blob_sha": "e5b8314e15f8a76ab712453ba7dd5af89fded1fc",
+      "bytes": 13664,
+      "source_url": "https://github.com/Hawkar-usls/janus-meta-registry/blob/60f092242e035298c4ee49874011a71c6b5e639a/research/the_magic_key/unchained_melody_9999in1_seagull_memory_anchor_function.v1.json",
+      "local_path": null,
+      "classification": "historical research; not current proof or executable authority"
+    }
+  ]
+}

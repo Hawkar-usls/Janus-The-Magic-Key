@@ -1,0 +1,42 @@
+{
+  "schema": "JANUS/MAGIC_KEY/ROADMAP/v1",
+  "date": "2026-12-13",
+  "stages": [
+    {
+      "id": "R0",
+      "name": "HISTORICAL REINCARNATION",
+      "status": "PARTIAL",
+      "gate": "Inventory pinned source, compare imported blob hashes, audit remaining source and original executable branches."
+    },
+    {
+      "id": "R1",
+      "name": "STRUCTURAL MICROKERNEL",
+      "status": "PLANNED",
+      "gate": "Bounded asynchronous read-only tasks; strict parsing, reversible transformations, no implicit execution."
+    },
+    {
+      "id": "R2",
+      "name": "REPRESENTATION INTELLIGENCE",
+      "status": "PLANNED",
+      "gate": "Preregister real held-out tasks; compare identical content with cost and semantic equivalence controls."
+    },
+    {
+      "id": "R3",
+      "name": "NEURAL MAGIC KEY",
+      "status": "PLANNED",
+      "gate": "Train selector, compare against fixed and heuristic baselines, preserve inherited state."
+    },
+    {
+      "id": "R4",
+      "name": "ORGANIC SYMBIOSIS",
+      "status": "PLANNED",
+      "gate": "Versioned interfaces with AGAPE, NIMB, GRAF, DEMI HEAD; authorization independent of data."
+    },
+    {
+      "id": "R5",
+      "name": "CLOSED COGNITIVE LOOP",
+      "status": "PLANNED",
+      "gate": "Measured generalization and retention across three causal cycles."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "JANUS/ORGAN_MANIFEST/v1",
+  "organ": "THE_MAGIC_KEY",
+  "role": "Structural Intelligence Organ",
+  "branch": "main",
+  "status": "HERITAGE_BOOTSTRAP",
+  "runtime": "NOT_CONNECTED",
+  "authority": "ADVISORY_ONLY",
+  "external_ai_gateway": "KEY_ONLY",
+  "resources": "free GitHub Actions only; bounded workloads",
+  "rules": [
+    "DATA != AUTHORITY",
+    "HASH != AUTHENTICATION",
+    "STRUCTURAL_VALIDITY != TRUTH",
+    "EXACT_FALLBACK_PRESERVED",
+    "NO_SYNTHETIC_CAPABILITY_CLAIMS",
+    "NO_SECRET_ACCESS",
+    "NO_UNTRUSTED_CODE_EXECUTION"
+  ],
+  "planned_interfaces": [
+    "AGAPE",
+    "NIMB",
+    "GRAF",
+    "DEMI_HEAD",
+    "PARADOX",
+    "KENSHI",
+    "CONDUCTOR"
+  ],
+  "registry_source_commit": "60f092242e035298c4ee49874011a71c6b5e639a"
+}
