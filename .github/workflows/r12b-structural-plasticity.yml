@@ -29,6 +29,7 @@ jobs:
             /janus_model/*.py
             /janus_model/extensions/*.py
             /janus_model/checkpoints/promoted.pt
+            /janus_model/state/JANUS_MODEL_STATE.json
             /tools/json_structural_intelligence_r12.py
           sparse-checkout-cone-mode: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
