@@ -1,5 +1,6 @@
 """Verify externally signed JANUS attestations; no keys are generated or trusted here."""
 import base64
+import binascii
 import json
 from datetime import datetime, timezone
 from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
@@ -60,6 +61,6 @@ def verify_attestation(raw: bytes, *, trusted_keys: dict, expected_issuer: str,
     try:
         sig = base64.b64decode(signature, validate=True)
         Ed25519PublicKey.from_public_bytes(public_key).verify(sig, canonical_claim_bytes(claims))
-    except (ValueError, InvalidSignature) as exc:
+    except (ValueError, binascii.Error, InvalidSignature) as exc:
         raise TrustGateError("signature verification failed") from exc
     return claims
