@@ -1,0 +1,25 @@
+name: Magic Key OpenRouter Paired Probe R1
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run source-bound paired probe, fail closed without free-tier key
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_FREE_MODEL }}
+        run: python tools/openrouter_magic_key_paired_probe_r1.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: magic-key-openrouter-paired-${{ github.run_id }}
+          path: research/openrouter/runtime/*.json
+          if-no-files-found: warn
