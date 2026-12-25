@@ -1,0 +1,19 @@
+name: Magic Key JSON Boundary R1
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  boundary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python tools/magic_key_json_boundary_r1.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: magic-key-json-boundary-${{ github.run_id }}
+          path: research/magic-key-boundary/runtime/*.json
