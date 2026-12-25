@@ -1,0 +1,148 @@
+{
+  "schema": "janus.magic_key.external_teacher_intake.r1",
+  "status": "PREPARED_HOLD_NO_PROVIDER_CALL",
+  "purpose": "Ask authorized external AI models to study JANUS and propose verifiable learning experience or legally exportable adapter weights",
+  "historical_basis": [
+    {
+      "repo": "Hawkar-usls/Janus-The-Magic-Key",
+      "path": "heritage/original/the_magic_key.v1.json",
+      "claim": "Declarative structural context and activation constraints, not execution authority"
+    },
+    {
+      "repo": "Hawkar-usls/janus-meta-registry",
+      "path": "data/JANUS-THE-MAGIC-KEY-R0-REAL-OBSERVATION-REPLAY-2026-12-13.json",
+      "claim": "Finite exact structural replay, not agent control"
+    },
+    {
+      "repo": "Hawkar-usls/janus-meta-registry",
+      "path": "data/JANUS-MAGIC-KEY-ASYNC-LEARNING-CIRCULATION-R1-REVIEW-2026-12-13.json",
+      "claim": "Research-only native training, no production admission"
+    }
+  ],
+  "original_universal_agent_control_receipt": "NOT_LOCATED",
+  "owner_gateway": "JANUS KEY",
+  "model_requests_authorized": false,
+  "preconditions": [
+    "Find original agent behavior before/after receipts",
+    "Resolve provider identity via KEY without disclosing secret",
+    "Verify provider route and zero paid budget with existing reservations",
+    "Confirm provider terms permit output use for training",
+    "Freeze real source and independent sealed exam"
+  ],
+  "teacher_request": {
+    "role": "External research collaborator for JANUS; not an administrator",
+    "task": "Study supplied public architecture and real failure evidence; identify verifiable improvements and independent test proposals. If export of model weights or adapters is available, provide only documented legal export procedure, compatibility and provenance; otherwise provide structured proposals, not invented weights.",
+    "do_not_request": [
+      "hidden weights of hosted proprietary models",
+      "secret prompts or credentials",
+      "privileged settings or unauthorized bypass",
+      "sealed exam content"
+    ],
+    "output_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "model_id",
+        "source_refs",
+        "claims",
+        "proposed_training_examples",
+        "weight_export",
+        "uncertainties"
+      ],
+      "properties": {
+        "model_id": {
+          "type": "string"
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "proposed_training_examples": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "source_ref",
+              "task",
+              "expected_behavior"
+            ],
+            "properties": {
+              "source_ref": {
+                "type": "string"
+              },
+              "task": {
+                "type": "string"
+              },
+              "expected_behavior": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "weight_export": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "available",
+            "method",
+            "license"
+          ],
+          "properties": {
+            "available": {
+              "type": "boolean"
+            },
+            "method": {
+              "type": "string"
+            },
+            "license": {
+              "type": "string"
+            }
+          }
+        },
+        "uncertainties": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "evaluation": {
+    "arms": [
+      "ordinary_text",
+      "canonical_structural_json",
+      "magic_key_semantic_constraints"
+    ],
+    "compare": [
+      "verifiable_claim_accuracy",
+      "heldout_transfer",
+      "training_data_rights",
+      "token_cost",
+      "latency",
+      "source_grounding"
+    ],
+    "requires": [
+      "same model and task",
+      "independent heldout",
+      "SURVIVE",
+      "MAAT",
+      "no CHAMPION writes"
+    ]
+  },
+  "authority": {
+    "external_output": "ADVISORY_ONLY",
+    "native_training": "HOLD",
+    "champion": "G66",
+    "candidate": "G67_HOLD"
+  }
+}
