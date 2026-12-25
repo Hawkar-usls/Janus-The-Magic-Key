@@ -8,7 +8,7 @@ for r in rows:
  try:
   with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"JANUS-Magic-Key-archival-audit"}),timeout=25) as f: data=f.read(2000000)
   if len(data)!=r["bytes"]:raise ValueError("size_mismatch")
-  blob="blob "+str(len(data))+"\\0";actual=hashlib.sha1(blob.encode()+data).hexdigest()
+  blob="blob "+str(len(data))+"\0";actual=hashlib.sha1(blob.encode()+data).hexdigest()
   if actual!=r["git_blob_sha"]:raise ValueError("git_blob_sha_mismatch")
   target=root/"restored"/r["name"];target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(data)
   matches=[{"line":i,"text":s[:180]} for i,s in enumerate(data.decode("utf-8","replace").splitlines(),1) if terms.search(s)][:12]
