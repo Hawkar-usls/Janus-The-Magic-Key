@@ -1,0 +1,20 @@
+name: Magic Key heritage recovery R1
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python tools/magic_key_heritage_recovery_r1.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: magic-key-heritage-recovery-${{ github.run_id }}
+          path: research/magic-key-heritage/runtime/
