@@ -1,0 +1,99 @@
+{
+  "schema": "JANUS/MAGIC_KEY/R2_RAW_SHA256_CONTEXT_UNLOCK/v1",
+  "date": "2026-12-28",
+  "status": "PREREGISTERED_RESEARCH_ONLY",
+  "yolo": {
+    "parent_protocols": [
+      "experiments/R1_ADAPTIVE_REPRESENTATION_PROTOCOL.json",
+      "experiments/R12B_STRUCTURAL_PLASTICITY_PROTOCOL.json",
+      "ROADMAP.json",
+      "ORGAN_MANIFEST.json"
+    ],
+    "fundamentum_negative_control": "Hawkar-usls/Janus-Fundamentum/archive/nas_dovod_sha_20261031/README.md",
+    "existing_demiurge_pr": "https://github.com/Hawkar-usls/Janus-Demiurge/pull/1473",
+    "acfi": "NOT_LOCATED_UNVERIFIED_NO_ASSUMED_RUNTIME"
+  },
+  "hypothesis": "Small authorized contextual retrieval cue can improve recovery from already stored verified content, without changing source content or claiming a SHA-256 inversion.",
+  "representations": {
+    "raw": "Exact UTF-8 source bytes X with source SHA256 retained as provenance only",
+    "digest": "SHA-256(X) as 64 hexadecimal characters, with no source bytes available to the answerer",
+    "digest_plus_authorized_lookup": "SHA-256(X) used as index to separately available immutable content-addressed source; source availability and lookup cost logged",
+    "raw_plus_cue": "Raw X plus minimal selector; match token/compute budgets",
+    "digest_plus_cue_without_lookup": "Negative control: cue cannot magically reconstruct arbitrary X from digest"
+  },
+  "factorial": {
+    "ticks_seconds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "directions": [
+      "forward",
+      "reverse",
+      "center_out"
+    ],
+    "state": [
+      "reset",
+      "persistent"
+    ],
+    "cue": [
+      "none",
+      "typed_context",
+      "random_control"
+    ],
+    "representation": [
+      "raw",
+      "digest_only",
+      "digest_with_authorized_lookup"
+    ]
+  },
+  "independence": {
+    "corpus": "Existing real immutable sources only; freeze source IDs, bytes, checksums, timestamps and task questions before experiment",
+    "splits": "source-family and chronological isolation; no overlap of original and digest variants across train/test",
+    "heldout": "Sealed independent real retrieval questions; no labels or answers in cue selection",
+    "counterbalance": "Randomize presentation order across runs, preserve exact timestamps and state boundaries",
+    "leakage": "No filenames, cached content, index metadata, prior seen raw data, or answer-bearing hints in digest-only arm"
+  },
+  "metrics": [
+    "exact_verified_fact_recall",
+    "retrieval_source_sha_match",
+    "false_reconstruction_rate",
+    "abstention_calibration",
+    "lookup_count",
+    "bytes_retrieved",
+    "latency",
+    "token_cost",
+    "protected_retention"
+  ],
+  "expected_limits": [
+    "Digest-only is many-to-one and cannot generally recover original message; apparent reconstruction requires checking leakage, small candidate universe, memorization or external lookup.",
+    "SHA-256 hexadecimal representation is not equivalent to raw source for semantic questions.",
+    "Temporal repetition alone does not add source information.",
+    "Hash binding does not authenticate provenance or grant access."
+  ],
+  "admission": {
+    "mode": "READ_ONLY",
+    "training": false,
+    "production": false,
+    "provider_calls": false,
+    "permission_changes": false,
+    "survive": "UNCHANGED",
+    "maat": "UNCHANGED",
+    "ocean": "NO_ADMISSION_BEFORE_INDEPENDENT_PASS",
+    "native_learning": "DISABLED"
+  },
+  "next_actions": [
+    "Identify actual ACFI module and read its source before assigning role",
+    "Build bounded read-only workflow harness using existing MAGIC KEY tooling",
+    "Independently reproduce and publish JSON receipt with raw/digest/lookup controls and negative outcomes",
+    "Submit for independent review and only then consider Ocean intake"
+  ]
+}
