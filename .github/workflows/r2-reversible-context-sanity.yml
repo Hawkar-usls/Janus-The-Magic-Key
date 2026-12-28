@@ -1,0 +1,24 @@
+name: MAGIC KEY R2 reversible context sanity
+on:
+  pull_request:
+    paths:
+      - 'tools/r2_reversible_context_sanity.py'
+      - 'experiments/R2_REVERSIBLE_CONTEXT_ACCESS_ADDENDUM.json'
+      - '.github/workflows/r2-reversible-context-sanity.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sanity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 tools/r2_reversible_context_sanity.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r2-reversible-context-receipt
+          path: r2-reversible-context-receipt.json
+          retention-days: 30

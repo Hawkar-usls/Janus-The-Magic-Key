@@ -1,0 +1,51 @@
+{
+  "schema": "JANUS/MAGIC_KEY/R2_REVERSIBLE_CONTEXT_ACCESS/v1",
+  "date": "2026-12-28",
+  "status": "PREREGISTERED_READ_ONLY",
+  "amends": "experiments/R2_RAW_VS_SHA256_TEMPORAL_CONTEXT_UNLOCK_PROTOCOL.json",
+  "reason": "SHA-256 destroys arbitrary recoverable source information; quantum locking analogy requires information retained in representation.",
+  "hypothesis": "Given identical immutable source bytes encoded reversibly under multiple representation conventions, a short non-answer-bearing selector can reduce interpretation errors or search cost relative to selector-free and shuffled-selector controls on unseen sources.",
+  "mechanisms": {
+    "encoding": "Bijective transformations only, with exact byte-for-byte roundtrip and SHA-256 provenance verification; do not use irreversible hashing as treatment",
+    "candidate_methods": [
+      "byte-order permutation with inverse",
+      "canonical byte encoding with documented inverse",
+      "two distinct lossless parse/serialization conventions with roundtrip proof"
+    ],
+    "key": "Minimal index selecting a documented inverse, with no answer bytes or source locator; measure key bits and whether it leaks answer or labels",
+    "controls": [
+      "raw untransformed",
+      "reversible no-key",
+      "reversible correct-key",
+      "reversible shuffled-key",
+      "SHA-256-only negative control",
+      "SHA-256+authorized lookup as separate retrieval baseline"
+    ],
+    "independent_test": "Freeze real source-family-disjoint heldout and questions before selector tuning; audit contamination and source timestamps; same byte and compute budgets; evaluator blind to arm.",
+    "measure": [
+      "exact roundtrip",
+      "verified fact retrieval",
+      "incorrect answers",
+      "abstention",
+      "key bits",
+      "source overlap",
+      "latency",
+      "memory state retention"
+    ],
+    "temporal": "Run separate stateful tests at 0..10 s, with real recorded wall-clock times; repeated reads do not prove memory retention",
+    "quantum_claim": "Classical reversible-context experiment only; no physical quantum information locking tested"
+  },
+  "integration": {
+    "Fundamentum": "Check information conservation and mathematical limits",
+    "MagicKey": "Existing R2 representation intelligence consumer",
+    "AURA5D": "Read-only integration after verifying existing implementation and actual consumer",
+    "CHRONOS": "Read-only timestamp provenance",
+    "ACFI": "UNVERIFIED_NOT_CONNECTED",
+    "Ocean": "HOLD",
+    "NativeLearning": "NO_TRAINING",
+    "SURVIVE": "UNCHANGED",
+    "MAAT": "UNCHANGED"
+  },
+  "success_gate": "Independent unseen real corpus, independently verified improvement against matched baselines, retention, no leakage; only then propose Ocean intake",
+  "fail_closed": true
+}
